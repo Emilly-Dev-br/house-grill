@@ -1,0 +1,672 @@
+
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #151515;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+}
+
+
+/* CABEÇALHO */
+
+header {
+    background-color: #111111;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    border-bottom: 1px solid #333333;
+}
+
+.logo {
+    color: #ffffff;
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.logo span {
+    color: #F28C28;
+}
+
+nav {
+    display: flex;
+    gap: 22px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #F28C28;
+}
+
+
+/* INÍCIO */
+
+.hero {
+    min-height: 580px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 20px;
+
+    background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.65),
+            rgba(0, 0, 0, 0.80)
+        ),
+        url("imagens/churrasco.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.hero-conteudo {
+    max-width: 750px;
+}
+
+.subtitulo {
+    color: #F28C28;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 4px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    line-height: 1.2;
+    margin: 20px 0;
+}
+
+.hero h1 span {
+    color: #F28C28;
+}
+
+.hero p {
+    color: #dddddd;
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+
+/* BOTÕES */
+
+.botao {
+    display: inline-block;
+    background-color: #E85D24;
+    color: #ffffff;
+    padding: 16px 28px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+.botao:hover {
+    background-color: #F28C28;
+    transform: translateY(-3px);
+}
+
+
+/* SOBRE */
+
+.sobre {
+    padding: 100px 20px;
+    text-align: center;
+    background-color: #202020;
+}
+
+.sobre-conteudo {
+    max-width: 750px;
+    margin: auto;
+}
+
+.sobre h2 {
+    color: #ffffff;
+    font-size: 36px;
+    margin: 20px 0;
+}
+
+.sobre p {
+    color: #bbbbbb;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+
+/* TÍTULOS DAS SEÇÕES */
+
+.titulo-secao {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.titulo-secao h2 {
+    font-size: 38px;
+    margin: 15px 0;
+}
+
+.titulo-secao p {
+    color: #bbbbbb;
+    font-size: 16px;
+}
+
+
+/* CARDÁPIO */
+
+.cardapio {
+    padding: 100px 8%;
+    background-color: #151515;
+}
+
+.cardapio-conteudo {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.cardapio-item {
+    background-color: #222222;
+    width: 310px;
+    border: 1px solid #353535;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.cardapio-item:hover {
+    transform: translateY(-10px);
+    border-color: #F28C28;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+.imagem-card {
+    width: 100%;
+    height: 220px;
+    overflow: hidden;
+}
+
+.imagem-card img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    transition: 0.4s;
+}
+
+.cardapio-item:hover img {
+    transform: scale(1.08);
+}
+
+.cardapio-texto {
+    padding: 25px;
+}
+
+.cardapio-texto h3 {
+    color: #F28C28;
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.cardapio-texto p {
+    color: #bbbbbb;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+
+/* RODÍZIO */
+
+.experiencia {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    padding: 100px 8%;
+    background-color: #202020;
+}
+
+/* AJUSTE EXCLUSIVO DA IMAGEM DO RODÍZIO */
+
+.experiencia-imagem {
+    flex: 1;
+    height: 380px;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+    .experiencia-imagem img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+    display: block;
+    background-color: #151515;
+}
+
+.experiencia-texto {
+    flex: 1;
+}
+
+.experiencia-texto h2 {
+    font-size: 38px;
+    margin: 20px 0;
+}
+
+.experiencia-texto p {
+    color: #bbbbbb;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+
+/* HAPPY HOUR */
+
+.happy-hour {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    padding: 100px 8%;
+    background-color: #151515;
+}
+
+.happy-hour-imagem {
+    flex: 1;
+    height: 380px;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.happy-hour-imagem img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+.happy-hour-texto {
+    flex: 1;
+}
+
+.happy-hour-texto h2 {
+    font-size: 38px;
+    margin: 20px 0;
+}
+
+.happy-hour-texto p {
+    color: #bbbbbb;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+
+/* GALERIA */
+
+.galeria {
+    padding: 100px 8%;
+    background-color: #202020;
+}
+
+.galeria-conteudo {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.galeria-item {
+    height: 280px;
+    overflow: hidden;
+    border-radius: 10px;
+    border: 1px solid #353535;
+}
+
+.galeria-item img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    transition: transform 0.4s;
+}
+
+.galeria-item:hover img {
+    transform: scale(1.08);
+}
+
+
+/* CONTATO */
+
+.contato {
+    padding: 90px 20px;
+    text-align: center;
+    background-color: #151515;
+}
+
+.contato h2 {
+    font-size: 34px;
+    margin: 20px 0;
+}
+
+.contato p {
+    color: #bbbbbb;
+    margin-bottom: 25px;
+}
+
+
+/* RODAPÉ */
+
+footer {
+    background-color: #101010;
+    padding: 35px 20px;
+    text-align: center;
+    border-top: 1px solid #333333;
+}
+
+footer p {
+    color: #888888;
+    font-size: 13px;
+    margin-top: 15px;
+}
+
+
+/* BOTÃO WHATSAPP */
+/* BOTÃO WHATSAPP */
+
+/* BOTÃO WHATSAPP */
+
+.whatsapp {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: #25D366;
+    color: white;
+    padding: 14px 22px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.35);
+    z-index: 1000;
+    transition: 0.3s;
+}
+
+.whatsapp:hover {
+    transform: translateY(-5px);
+    background-color: #1ebe5d;
+}
+
+.whatsapp-icone {
+    font-size: 23px;
+}
+
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 700px) {
+
+    header {
+        flex-direction: column;
+        gap: 25px;
+        padding: 25px 15px;
+    }
+
+    nav {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 18px;
+    }
+
+    .hero {
+        min-height: 500px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .sobre h2 {
+        font-size: 28px;
+    }
+
+    .cardapio {
+        padding: 70px 20px;
+    }
+
+    .titulo-secao h2 {
+        font-size: 32px;
+    }
+
+    .cardapio-item {
+        width: 100%;
+        max-width: 380px;
+    }
+
+    .experiencia,
+    .happy-hour {
+        flex-direction: column;
+        padding: 70px 20px;
+        gap: 35px;
+    }
+
+    .happy-hour-imagem {
+        order: -1;
+    }
+
+    .experiencia-imagem,
+    .happy-hour-imagem {
+        width: 100%;
+        height: 260px;
+    }
+
+    .experiencia-texto h2,
+    .happy-hour-texto h2 {
+        font-size: 30px;
+    }
+
+    .galeria {
+        padding: 70px 20px;
+    }
+
+    .galeria-conteudo {
+        grid-template-columns: 1fr;
+    }
+
+    .galeria-item {
+        height: 230px;
+    }
+
+    .contato h2 {
+        font-size: 27px;
+    }
+
+}
+.contato .botao {
+    margin: 10px;
+}
+/* ÁREA KIDS */
+
+.area-kids {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    padding: 90px 8%;
+    background-color: #151515;
+}
+
+.area-kids-imagem {
+    flex: 1;
+    height: 380px;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.area-kids-imagem img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.area-kids-texto {
+    flex: 1;
+}
+
+.area-kids-texto h2 {
+    font-size: 38px;
+    margin: 15px 0;
+}
+
+.area-kids-texto p {
+    color: #ccc;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+@media (max-width: 700px) {
+    .area-kids {
+        flex-direction: column;
+        padding: 55px 6%;
+        gap: 25px;
+    }
+
+    .area-kids-imagem {
+        width: 100%;
+        height: 260px;
+    }
+
+    .area-kids-texto h2 {
+        font-size: 30px;
+    }
+}
+/* BOTÃO FLUTUANTE WHATSAPP */
+
+.whatsapp {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: #25D366;
+    color: white;
+    padding: 14px 22px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.35);
+    z-index: 1000;
+    transition: 0.3s;
+}
+
+.whatsapp:hover {
+    transform: translateY(-5px);
+    background-color: #1ebe5d;
+}
+
+.whatsapp i {
+    font-size: 25px;
+}
+
+/* RODAPÉ PROFISSIONAL */
+
+.rodape {
+    background-color: #0b0b0b;
+    padding: 55px 20px 25px;
+    text-align: center;
+}
+
+.rodape-logo {
+    font-size: 28px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    color: white;
+}
+
+.rodape-logo span {
+    color: #e87524;
+}
+
+.rodape-descricao {
+    color: #aaa;
+    margin: 15px 0 25px;
+}
+
+.rodape-redes {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    margin-bottom: 30px;
+}
+
+.rodape-redes a {
+    width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #202020;
+    color: white;
+    border-radius: 50%;
+    font-size: 21px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.rodape-redes a:hover {
+    background-color: #e87524;
+    transform: translateY(-5px);
+}
+
+.rodape-linha {
+    width: 80%;
+    height: 1px;
+    background-color: #333;
+    margin: 25px auto;
+}
+
+.rodape-copy {
+    color: #777;
+    font-size: 13px;
+}
+
+@media (max-width: 700px) {
+    .rodape {
+        padding: 40px 15px 20px;
+    }
+
+    .rodape-logo {
+        font-size: 24px;
+    }
+}
